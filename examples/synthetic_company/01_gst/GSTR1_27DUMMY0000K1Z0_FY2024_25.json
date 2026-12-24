@@ -1,0 +1,92 @@
+{
+  "gstin": "27DUMMY0000K1Z0",
+  "fp": "032025",
+  "note": "SYNTHETIC DUMMY DATA FOR TESTING ONLY",
+  "b2b": [
+    {
+      "ctin": "27DUMMY0001A1Z1",
+      "inv": [
+        {
+          "inum": "KPC/24-25/001",
+          "idt": "15-06-2024",
+          "val": 82600000.0,
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 70000000.0,
+                "iamt": 0.0,
+                "camt": 6300000.0,
+                "samt": 6300000.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "KPC/24-25/002",
+          "idt": "18-11-2024",
+          "val": 66080000.0,
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 56000000.0,
+                "iamt": 10080000.0,
+                "camt": 0.0,
+                "samt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cs": [
+    {
+      "sply_ty": "INTRA",
+      "rt": 18,
+      "txval": 4500000.0,
+      "camt": 405000.0,
+      "samt": 405000.0
+    }
+  ],
+  "exp": [
+    {
+      "exp_typ": "WOPAY",
+      "inv": [
+        {
+          "inum": "EXP/24-25/01",
+          "idt": "10-01-2025",
+          "val": 22000000.0,
+          "itms": [
+            {
+              "txval": 22000000.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cdnr": [
+    {
+      "ctin": "27DUMMY0001A1Z1",
+      "nt": [
+        {
+          "ntty": "C",
+          "nt_num": "CN/24-25/01",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 4000000.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

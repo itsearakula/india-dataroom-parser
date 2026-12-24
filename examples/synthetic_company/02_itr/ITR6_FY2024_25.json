@@ -1,0 +1,32 @@
+{
+  "ITR": {
+    "ITR6": {
+      "Form_ITR6": {
+        "AssessmentYear": "2025-26",
+        "FormName": "ITR-6"
+      },
+      "PartA_GEN1": {
+        "OrgFirmInfo": {
+          "PAN": "DUMMY0000K",
+          "AssesseeName": {
+            "SurNameOrOrgName": "Kaveri Precision Components Private Limited (DUMMY)"
+          }
+        }
+      },
+      "PartA_PL": {
+        "CreditsToPL": {
+          "TotRevenueFrmOperations": 141200000.0
+        },
+        "ProfitBeforeTax": 18640000.0
+      },
+      "PartB_TI": {
+        "TotalIncome": 19210000.0
+      },
+      "PartB_TTI": {
+        "ComputationOfTaxLiability": {
+          "GrossTaxLiability": 4834773.0
+        }
+      }
+    }
+  }
+}

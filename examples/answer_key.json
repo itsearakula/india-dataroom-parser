@@ -1,0 +1,39 @@
+{
+  "company_name": "Kaveri Precision Components Private Limited (DUMMY)",
+  "identifiers": {
+    "pan": "DUMMY0000K",
+    "gstin": "27DUMMY0000K1Z0",
+    "cin": "U29999MH2019PTC000000"
+  },
+  "expected_fields": {
+    "gstr1_taxable_turnover": 148500000.0,
+    "gstr3b_taxable_turnover": 141200000.0,
+    "gstr3b_itc_claimed": 14250000.0,
+    "itr_revenue_from_operations": 141200000.0,
+    "itr_profit_before_tax": 18640000.0,
+    "itr_total_income": 19210000.0,
+    "itr_tax_payable": 4834773.0,
+    "authorized_capital": 20000000.0,
+    "paid_up_capital": 15000000.0,
+    "mca_revenue_from_operations": 134000000.0,
+    "mca_profit_after_tax": 13805227.0,
+    "mca_net_worth": 64500000.0,
+    "tally_sales_turnover": 134000000.0,
+    "tally_excel_sales_turnover": 134000000.0
+  },
+  "expected_related_parties": [
+    "Kaveri Logistics LLP",
+    "Meera Deshmukh",
+    "Deccan Tooling Solutions Pvt Ltd"
+  ],
+  "expected_flag_counts": {
+    "gstr1_vs_gstr3b_mismatch": 1,
+    "turnover_gst_vs_itr": 1,
+    "turnover_gst_vs_tally": 1,
+    "turnover_itr_vs_tally": 1,
+    "related_party_bank_match": 3,
+    "related_party_tally_match": 2,
+    "large_cash_deposit": 2,
+    "round_tripping_hint": 2
+  }
+}

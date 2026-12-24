@@ -1,0 +1,27 @@
+{
+  "gstin": "27DUMMY0000K1Z0",
+  "ret_period": "032025",
+  "note": "SYNTHETIC DUMMY DATA FOR TESTING ONLY",
+  "sup_details": {
+    "osup_det": {
+      "txval": 119200000.0,
+      "iamt": 10080000.0,
+      "camt": 5688000.0,
+      "samt": 5688000.0
+    },
+    "osup_zero": {
+      "txval": 22000000.0,
+      "iamt": 0.0
+    },
+    "osup_nil_exmp": {
+      "txval": 0.0
+    }
+  },
+  "itc_elg": {
+    "itc_net": {
+      "iamt": 6250000.0,
+      "camt": 4000000.0,
+      "samt": 4000000.0
+    }
+  }
+}
