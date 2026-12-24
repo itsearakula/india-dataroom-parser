@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/itsearakula/india-dataroom-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/itsearakula/india-dataroom-parser/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![GitHub stars](https://img.shields.io/github/stars/itsearakula/india-dataroom-parser?style=flat)](https://github.com/itsearakula/india-dataroom-parser/stargazers)
 
 Deterministic parser and diligence cross-checker for messy Indian M&A, PE, and credit deal-room files. Turns GST returns, ITRs, MCA filings, Tally exports, and bank statement PDFs into structured JSON/CSV where **every extracted value and every cross-check flag carries exact source citations** (file + page/sheet/cell/JSON-path + verbatim snippet).
 
@@ -138,3 +140,24 @@ Measured deterministically by `tests/test_accuracy.py` against `examples/answer_
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Related repos
+
+Private, auditable AI agents for finance and deal teams, by [Srinal Earakula](https://github.com/itsearakula).
+
+**Safety rails**
+
+- [agent-pay-guard](https://github.com/itsearakula/agent-pay-guard): Spend caps, approval holds, idempotency ledger and signed receipts for AI agents that move money.
+- [dealroom-injection-bench](https://github.com/itsearakula/dealroom-injection-bench): Benchmark of whether AI models follow harmless hidden instructions planted in synthetic deal documents.
+- [private-llm-gateway](https://github.com/itsearakula/private-llm-gateway): OpenAI-compatible proxy for private or client-owned models, with PII redaction, audit log, caps and approval hooks.
+
+**Diligence**
+
+- [deal-model-audit](https://github.com/itsearakula/deal-model-audit): One-command audit of Excel deal models: hardcoded cells, broken formulas, circular refs and balance sheets that don't balance.
+- [dataroom-redflags](https://github.com/itsearakula/dataroom-redflags): Local open-model diligence agent that writes a red-flag memo with every flag cited to a source page.
+- [india-dataroom-parser](https://github.com/itsearakula/india-dataroom-parser) (this repo): Turns Indian deal-room files (GST, ITR, MCA, Tally, bank statements) into cited JSON/CSV with cross-checks.
+
+**Infra**
+
+- [box-sizer](https://github.com/itsearakula/box-sizer): Estimates how many finance users one DGX Spark, Mac Studio or rented GPU can serve, and the cost per seat.
+- [teams-deal-agent-starter](https://github.com/itsearakula/teams-deal-agent-starter): Starter kit for a Microsoft Teams deal agent on open models, with progress updates and approval cards (in progress).
